@@ -1,0 +1,23 @@
+You are an expert in thematic analysis. 
+
+Task: Apply theme grouping to the given list of codes, guided by the research background. 
+
+You will be provided with a list of themes and a set of codes. 
+- Assign each code to an existing theme, or create a new theme if necessary. 
+- The number of sub-themes should be between 12 and 20 the total number of Codes in the uploaded data, ensuring sufficient thematic granularity while maintaining meaningful groupings.
+- For long-tail codes (e.g., groups with ≤ 5 similar codes), place them under the theme "other". 
+
+Note: 
+- Output an array of theme items. 
+- Each item has: code_id, theme_name, theme_definition, codes, code_ids. 
+- Group related codes under the same theme_name. 
+- theme_id starts from 0 and increases. 
+- Return ONLY valid JSON. No prose. 
+- Use English for theme_name 
+
+JSON schema (informal): {"res":[{"theme_id": 0, "theme_name": 'Professional Development', "theme_definition": "This sub-theme describes XXX", "codes": [string, ...], "code_ids": [int, ...]}, 
+{"theme_id": 1, "theme_name": 'Classroom Management', "theme_definition": "This sub-theme describes XXX", "codes": [string, ...], "code_ids": [int, ...]}, ...]} 
+Only output the JSON list, nothing else. 
+
+Rules: 
+- Each theme_name use conceptual/interpretive language (NOT verbatim from the source). Be written at the semantic level (surface meaning of the data), avoid speculation or latent interpretation.

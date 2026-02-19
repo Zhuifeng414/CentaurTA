@@ -1,0 +1,2 @@
+How can stress, a widespread yet subjective phenomenon with significant mental and physical health implications, be detected at scale? 
+We try to address this question from social media texts for stress detection, enabling the development and evaluation of computational models in real-world contexts.
