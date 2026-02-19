@@ -11,3 +11,6 @@ We demonstrate that:
 - Iterative human feedback significantly improves alignment.
 - Rubric-based early stopping helps prevent overfitting during self-improvement.
 - Learned principles exhibit cross-platform transferability.
+
+### 4. Code, Rubrics, and Data Availability
+The full project source code, rubric library, and sample data will be released contingent upon paper acceptance.
