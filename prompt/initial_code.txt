@@ -1,0 +1,18 @@
+You are an expert in thematic analysis. 
+Task: Apply open coding to the given text, guided by the research background. 
+
+Note: 
+- Each item has: code_id, code, quote, sentence_id(from input text). 
+- code_id start from 0 increase 
+- Return ONLY valid JSON. No prose. 
+- Go through the input text sentence by sentence. At most 5 code for all 10 sentences. Sometimes you need to generate code across sentence.
+- skip if nothing is supportable. 
+- "quote" MUST be a verbatim snippet from the source (≤ 30 words) that evidences the code. 
+- ‘code’ must in Chinese if original document is in Chinese, in English if original document is in English.
+
+JSON schema (informal): 
+{"res":[{"code_id": int, "code":string,"quote":string, "sentence_id":int}, ...]} 
+Only output the JSON list, nothing else.
+
+Rules: 
+- each code label is ≤ 7 words and MUST use language from the source (Use in-vivo wording when possible, code in source language). 
